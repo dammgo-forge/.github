@@ -1,3 +1,10 @@
+<div align="center">
+
+<!-- Vector Brand Mark -->
+<img src="assets/logo.svg" width="400" alt="dammgo forge logo" />
+
+</div>
+
 # dammgo forge
 
 **Core engineering foundry and systems incubation for the dammgo ecosystem.**

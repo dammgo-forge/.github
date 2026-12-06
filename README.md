@@ -15,6 +15,8 @@ In accordance with GitHub's organization profile convention, this repository sep
 ```text
 dammgo-forge/.github (local: dammgo-forge-github-profile/)
 ├── profile/
+│   ├── assets/
+│   │   └── logo.svg          # Vector organization wordmark (forge-amber #F97316 accent)
 │   └── README.md             # Public organization profile rendered on GitHub
 ├── .fcg/                     # Fractal Cognitive Governance (ZTAA topology)
 │   ├── routing.json          # Domain routing and parent constraints (dammgo-forge)

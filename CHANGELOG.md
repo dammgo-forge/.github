@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-06
+
+### Added
+- Added vector organization wordmark (`profile/assets/logo.svg`) with forge-amber (`#F97316`) accent and integrated it into `profile/README.md`.
+
 ## [1.0.0] - 2026-12-06
 
 ### Added
